@@ -12,7 +12,6 @@ type SubItem = {
 };
 
 const items: SubItem[] = [
-  { label: "Dashboard", to: "/dashboard" },
   { label: "Pengingat Tagihan", to: "/payment-link" },
   {
     label: "Status Pembayaran Payment Link",
