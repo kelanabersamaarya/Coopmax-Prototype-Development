@@ -8,10 +8,11 @@ import { cn } from "@/lib/utils";
 type SubItem = {
   label: string;
   to: string;
+  end?: boolean;
 };
 
 const items: SubItem[] = [
-  { label: "Pengaturan", to: "/pengaturan-umum" },
+  { label: "Pengaturan", to: "/pengaturan-umum", end: true },
   { label: "Notifikasi", to: "/pengaturan-notifikasi" },
   { label: "Operasional Harian", to: "/pengaturan-umum/operasional-harian" },
 ];
@@ -70,6 +71,7 @@ export default function SidebarPengaturanUmumMenu() {
                 <NavLink
                   key={item.label}
                   to={item.to}
+                  end={item.end}
                   className={({ isActive }) =>
                     cn(
                       "block w-full rounded-xl px-2.5 py-2 text-[13px] font-semibold transition",
