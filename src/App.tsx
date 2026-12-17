@@ -371,6 +371,7 @@ const App = () => (
             />
 
             <Route path="pengaturan-umum" element={<PengaturanUmum />} />
+            <Route path="pengaturan-umum/operasional-harian" element={<ObsWaktuAksesOperasional />} />
             <Route path="pengaturan-notifikasi" element={<PengaturanNotifikasi />} />
             <Route path="pengaturan-notifikasi/tambah" element={<PengaturanNotifikasiTambah />} />
             <Route path="pengaturan-notifikasi/ubah/:id" element={<PengaturanNotifikasiUbah />} />
@@ -396,7 +397,7 @@ const App = () => (
             />
             <Route
               path="obs-samudra-harta/waktu-akses-operasional"
-              element={<ObsWaktuAksesOperasional />}
+              element={<Navigate to="/pengaturan-umum/operasional-harian" replace />}
             />
             <Route path="login/simulasi" element={<LoginSimulasi />} />
             <Route

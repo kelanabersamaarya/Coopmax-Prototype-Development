@@ -8,7 +8,6 @@ import SidebarPinjamanMenu from "@/components/SidebarPinjamanMenu";
 import SidebarSimpananMenu from "@/components/SidebarSimpananMenu";
 import SidebarLaporanMenu from "@/components/SidebarLaporanMenu";
 import SidebarObsMenu from "@/components/SidebarObsMenu";
-import SidebarObsSuperAdminMenu from "@/components/SidebarObsSuperAdminMenu";
 import SidebarPengaturanUmumMenu from "@/components/SidebarPengaturanUmumMenu";
 import SidebarMobileMenu from "@/components/SidebarMobileMenu";
 import SidebarSakSimpananMenu from "@/components/SidebarSakSimpananMenu";
@@ -224,7 +223,6 @@ export default function Index() {
                         <SidebarNavItem item={nav[0].items[0]!} />
                         <SidebarObsMenu />
                         <SidebarLoginMenu />
-                        <SidebarObsSuperAdminMenu />
                       </div>
                     ) : (
                       nav.map((g, idx) => (
@@ -260,7 +258,6 @@ export default function Index() {
                                 {!isPinjamanArea && !isMobileArea ? (
                                   <SidebarLoginMenu />
                                 ) : null}
-                                {isObsArea ? <SidebarObsSuperAdminMenu /> : null}
                                 {!isObsArea ? <SidebarSakAkuntingMenu to="/pinjaman/akunting" /> : null}
                                 {!isObsArea ? <SidebarLaporanMenu /> : null}
                                 {!isObsArea && !location.pathname.startsWith("/obs-samudra-harta") ? (

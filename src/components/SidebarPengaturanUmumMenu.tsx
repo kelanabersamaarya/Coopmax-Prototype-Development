@@ -13,13 +13,15 @@ type SubItem = {
 const items: SubItem[] = [
   { label: "Pengaturan", to: "/pengaturan-umum" },
   { label: "Notifikasi", to: "/pengaturan-notifikasi" },
+  { label: "Operasional Harian", to: "/pengaturan-umum/operasional-harian" },
 ];
 
 export default function SidebarPengaturanUmumMenu() {
   const location = useLocation();
   const isActive =
     location.pathname.startsWith("/pengaturan-umum") ||
-    location.pathname.startsWith("/pengaturan-notifikasi");
+    location.pathname.startsWith("/pengaturan-notifikasi") ||
+    location.pathname.startsWith("/pengaturan-umum/operasional-harian");
   const [open, setOpen] = React.useState<boolean>(isActive);
 
   React.useEffect(() => {
