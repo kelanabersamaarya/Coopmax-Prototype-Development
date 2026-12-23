@@ -6,7 +6,7 @@ import { Separator } from "@/components/ui/separator";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { Search, X, ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
+import { Search, X, ChevronLeft, ChevronRight } from "lucide-react";
 import { toast } from "sonner";
 import {
   Select,
@@ -15,7 +15,6 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { useNavigate } from "react-router-dom";
 import {
   getLoanTransactionsForAccount,
   LOAN_TRANSACTIONS_UPDATED_EVENT,
@@ -97,7 +96,6 @@ export default function LoanPaymentTransactionHistoryDialog({
   accountNo: string;
   showNoteColumn?: boolean;
 }) {
-  const navigate = useNavigate();
   const [dateStart, setDateStart] = React.useState("");
   const [dateEnd, setDateEnd] = React.useState("");
   const [pageSize, setPageSize] = React.useState<number>(20);
@@ -355,15 +353,9 @@ export default function LoanPaymentTransactionHistoryDialog({
                           Sisa Pinjaman<br />Akhir
                         </th>
 
-                        <th className={cn(headerTh, "w-[170px] whitespace-nowrap")}>Keterangan</th>
-
                         {showNoteColumn ? (
                           <th className={cn(headerTh, "w-[170px] whitespace-nowrap")}>Catatan</th>
                         ) : null}
-
-                        <th className={cn(headerTh, "w-[90px] text-left")}>
-                          DETAIL<br />TRANSAKSI
-                        </th>
                       </tr>
                     </thead>
 
@@ -371,7 +363,7 @@ export default function LoanPaymentTransactionHistoryDialog({
                       {paged.length === 0 ? (
                         <tr>
                           <td
-                          colSpan={showNoteColumn ? 14 : 13}
+                          colSpan={showNoteColumn ? 12 : 11}
                           className="px-4 py-10 text-center text-sm text-slate-600"
                         >
                             Tidak ada transaksi.
@@ -380,9 +372,6 @@ export default function LoanPaymentTransactionHistoryDialog({
                       ) : (
                         paged.map((r, idx) => {
                           const derivedNo = (page - 1) * pageSize + idx + 1;
-                          const trxNo = `BA/${r.tanggal.replace(/-/g, "")}/${String(
-                            derivedNo,
-                          ).padStart(4, "0")}`;
 
                           return (
                             <tr
@@ -470,12 +459,6 @@ export default function LoanPaymentTransactionHistoryDialog({
                                 {r.sisaPinjamanAkhir}
                               </td>
 
-                              <td className={cn(tdBase, "max-w-[170px] text-slate-700")}>
-                                <div className="whitespace-normal leading-snug">
-                                  {r.keterangan || "-"}
-                                </div>
-                              </td>
-
                               {showNoteColumn ? (
                                 <td className={cn(tdBase, "max-w-[170px] text-slate-700")}>
                                   <div className="whitespace-normal leading-snug">
@@ -483,23 +466,6 @@ export default function LoanPaymentTransactionHistoryDialog({
                                   </div>
                                 </td>
                               ) : null}
-
-                              <td className={cn(tdBase, "w-[90px] text-center")}>
-                                <button
-                                  type="button"
-                                  onClick={() => {
-                                    onOpenChange(false);
-                                    navigate(
-                                      `/loans/transactions/${encodeURIComponent(trxNo)}`,
-                                    );
-                                  }}
-                                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-transparent text-slate-500 ring-0 transition hover:bg-slate-100 hover:text-slate-700"
-                                  aria-label="Lihat detail transaksi"
-                                  title="Lihat detail transaksi"
-                                >
-                                  <ExternalLink className="h-5 w-5" />
-                                </button>
-                              </td>
                             </tr>
                           );
                         })
