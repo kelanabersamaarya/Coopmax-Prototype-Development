@@ -6,6 +6,7 @@ import { toast } from "sonner";
 import MobileMockupFrame from "@/components/mobile/MobileMockupFrame";
 import EKolektorLoginHeader from "@/components/mobile/EKolektorLoginHeader";
 import EKolektorHome from "@/components/mobile/EKolektorHome";
+import EKolektorTransactions from "@/components/mobile/EKolektorTransactions";
 import type { EKolektorTodayTransaction } from "@/components/mobile/e-kolektor-types";
 import {
   getEKolektorTransactions,
@@ -21,6 +22,7 @@ export default function EKolektorFaceLoginMockup() {
   const [isScanning, setIsScanning] = React.useState(false);
   const [biometricEnabled, setBiometricEnabled] = React.useState(() => localStorage.getItem("dyad.e-kolektor.face-biometric-enabled") === "true");
   const [transactions, setTransactions] = React.useState<EKolektorTodayTransaction[]>(() => getEKolektorTransactions());
+  const [showTransactions, setShowTransactions] = React.useState(false);
 
   React.useEffect(() => {
     saveEKolektorTransactions(transactions);
@@ -50,15 +52,31 @@ export default function EKolektorFaceLoginMockup() {
   if (loggedIn) {
     return (
       <MobileMockupFrame edgeToEdge>
-        <EKolektorHome
-          transactions={transactions}
-          onBiometricEnabled={() => setBiometricEnabled(true)}
-          biometricEnabled={biometricEnabled}
-          onBiometricChange={setBiometricEnabled}
-          biometricType="face"
-          onLogout={() => setLoggedIn(false)}
-          onOpenTransactions={() => {}}
-        />
+        {showTransactions ? (
+          <EKolektorTransactions
+            onBackHome={() => setShowTransactions(false)}
+            onTransactionSaved={(transaction) => {
+              setTransactions((current) => {
+                if (current.some((item) => item.id === transaction.id)) return current;
+                return [transaction, ...current];
+              });
+            }}
+          />
+        ) : (
+          <EKolektorHome
+            transactions={transactions}
+            onBiometricEnabled={() => setBiometricEnabled(true)}
+            biometricEnabled={biometricEnabled}
+            onBiometricChange={setBiometricEnabled}
+            biometricType="face"
+            onLogout={() => {
+              setLoggedIn(false);
+              setShowTransactions(false);
+            }}
+            onOpenTransactions={() => setShowTransactions(true)}
+            onOpenReport={() => {}}
+          />
+        )}
       </MobileMockupFrame>
     );
   }

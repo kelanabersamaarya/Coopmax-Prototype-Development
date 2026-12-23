@@ -6,6 +6,10 @@ import { cn } from "@/lib/utils";
 import EKolektorSimpananAsset from "@/components/mobile/EKolektorSimpananAsset";
 import EKolektorPinjamanInfo from "@/components/mobile/EKolektorPinjamanInfo";
 import EKolektorEmptyState from "@/components/mobile/EKolektorEmptyState";
+import {
+  hasEKolektorEnabledLoanProduct,
+  LOAN_PRODUCTS_CHANGED_EVENT,
+} from "@/lib/loanProductsStore";
 
 type TransactionTab = "simpanan" | "pinjaman";
 
@@ -23,18 +27,35 @@ export default function EKolektorTransactionTabs({
   showAccounts: boolean;
 }) {
   const [activeTab, setActiveTab] = React.useState<TransactionTab>("simpanan");
+  const [showLoanTab, setShowLoanTab] = React.useState(() => hasEKolektorEnabledLoanProduct());
+
+  React.useEffect(() => {
+    const syncLoanTab = () => {
+      const enabled = hasEKolektorEnabledLoanProduct();
+      setShowLoanTab(enabled);
+      if (!enabled) setActiveTab("simpanan");
+    };
+
+    window.addEventListener(LOAN_PRODUCTS_CHANGED_EVENT, syncLoanTab);
+    return () => window.removeEventListener(LOAN_PRODUCTS_CHANGED_EVENT, syncLoanTab);
+  }, []);
 
   const tabs = [
+
     {
       id: "simpanan" as const,
       label: "Simpanan",
       icon: PiggyBank,
     },
-    {
-      id: "pinjaman" as const,
-      label: "Pinjaman",
-      icon: HandCoins,
-    },
+    ...(showLoanTab
+      ? [
+          {
+            id: "pinjaman" as const,
+            label: "Pinjaman",
+            icon: HandCoins,
+          },
+        ]
+      : []),
   ];
 
   return (

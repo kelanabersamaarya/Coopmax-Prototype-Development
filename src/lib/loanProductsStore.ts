@@ -72,6 +72,12 @@ export function hasPaymentLinkEnabledLoanProduct() {
   );
 }
 
+export function hasEKolektorEnabledLoanProduct() {
+  return getLoanProducts().some(
+    (product) => product.formConfig?.eKolektorEnabled === true,
+  );
+}
+
 export function createLoanProduct(input: Omit<LoanProduct, "id" | "createdAt">) {
   const next: LoanProduct = {
     ...input,
