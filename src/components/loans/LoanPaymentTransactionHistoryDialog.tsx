@@ -243,19 +243,43 @@ export default function LoanPaymentTransactionHistoryDialog({
               </div>
 
               <div className="grid gap-3 md:grid-cols-[476px_476px_120px] md:items-center">
-                <Input
-                  value={dateStart}
-                  onChange={(e) => setDateStart(e.target.value)}
-                  placeholder="Tanggal awal"
-                  className={cn(inputCls, "w-full")}
-                />
+                <div className="relative">
+                  <Input
+                    value={dateStart}
+                    onChange={(e) => setDateStart(e.target.value)}
+                    placeholder="Tanggal awal"
+                    className={cn(inputCls, "w-full pr-10")}
+                  />
+                  {dateStart ? (
+                    <button
+                      type="button"
+                      onClick={() => setDateStart("")}
+                      aria-label="Hapus tanggal awal"
+                      className="absolute right-0 top-0 inline-flex h-[30px] w-8 items-center justify-center rounded-r-[5px] bg-[#7e93b3] text-white transition hover:bg-[#6f84a5]"
+                    >
+                      <X className="h-4 w-4 stroke-[3]" />
+                    </button>
+                  ) : null}
+                </div>
 
-                <Input
-                  value={dateEnd}
-                  onChange={(e) => setDateEnd(e.target.value)}
-                  placeholder="Tanggal akhir"
-                  className={cn(inputCls, "w-full")}
-                />
+                <div className="relative">
+                  <Input
+                    value={dateEnd}
+                    onChange={(e) => setDateEnd(e.target.value)}
+                    placeholder="Tanggal akhir"
+                    className={cn(inputCls, "w-full pr-10")}
+                  />
+                  {dateEnd ? (
+                    <button
+                      type="button"
+                      onClick={() => setDateEnd("")}
+                      aria-label="Hapus tanggal akhir"
+                      className="absolute right-0 top-0 inline-flex h-[30px] w-8 items-center justify-center rounded-r-[5px] bg-[#7e93b3] text-white transition hover:bg-[#6f84a5]"
+                    >
+                      <X className="h-4 w-4 stroke-[3]" />
+                    </button>
+                  ) : null}
+                </div>
 
                 <Button
                   onClick={() =>
