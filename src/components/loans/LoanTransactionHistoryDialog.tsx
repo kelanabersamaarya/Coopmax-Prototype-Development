@@ -318,8 +318,8 @@ export default function LoanTransactionHistoryDialog({
                     <colgroup>
                       <col className="w-[58px]" />
                       <col className="w-[80px]" />
-                      <col className="w-[105px]" />
                       <col className="w-[100px]" />
+                      <col className="w-[105px]" />
                       <col className="w-[115px]" />
                       <col className="w-[110px]" />
                       <col className="w-[120px]" />
@@ -339,14 +339,14 @@ export default function LoanTransactionHistoryDialog({
                           Angsuran<br />Ke-
                         </th>
 
-                        <th className={cn(headerTh, "w-[105px]")}>
-                          Periode<br />Tagihan
-                        </th>
-
                         <th className={cn(headerTh, "px-1")}>
                           Tanggal
                           <br />
                           Transaksi
+                        </th>
+
+                        <th className={cn(headerTh, "w-[105px]")}>
+                          Periode<br />Tagihan
                         </th>
 
                         <th className={cn(headerTh, "w-[115px]")}>
@@ -417,10 +417,6 @@ export default function LoanTransactionHistoryDialog({
                                 {derivedNo <= 5 ? derivedNo : "-"}
                               </td>
 
-                              <td className={cn(tdBase, "w-[105px] text-slate-900 whitespace-nowrap")}>
-                                {r.periodeAngsuran}
-                              </td>
-
                               <td
                                 className={cn(
                                   tdBase,
@@ -428,6 +424,10 @@ export default function LoanTransactionHistoryDialog({
                                 )}
                               >
                                 {r.tanggal}
+                              </td>
+
+                              <td className={cn(tdBase, "w-[105px] text-slate-900 whitespace-nowrap")}>
+                                {r.periodeAngsuran}
                               </td>
 
                               <td className={cn(tdBase, "w-[115px] text-slate-900")}>
