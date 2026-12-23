@@ -1235,7 +1235,7 @@ export default function LoanProductForm({
 
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <div className="text-base font-semibold text-slate-900">
-          Konfigurasi Fee Kolektor
+          Konfigurasi Kolektor
         </div>
         <Button onClick={addCollectorFee} className={style.addFeeButtonClassName}>
           <Plus className={style.addFeeButtonIconClassName} />
