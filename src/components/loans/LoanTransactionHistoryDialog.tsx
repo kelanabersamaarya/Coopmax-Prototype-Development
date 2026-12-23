@@ -309,7 +309,7 @@ export default function LoanTransactionHistoryDialog({
                       <col className="w-[130px]" />
                       <col className="w-[170px]" />
                       {showNoteColumn ? <col className="w-[170px]" /> : null}
-                      <col className="w-[130px]" />
+                      <col className="w-[90px]" />
                     </colgroup>
                   <thead className="bg-white">
                     <tr className="border-b border-[#d5dce7]">
@@ -365,10 +365,8 @@ export default function LoanTransactionHistoryDialog({
                           <th className={cn(headerTh, "w-[170px] whitespace-nowrap")}>Catatan</th>
                         ) : null}
 
-                        <th className={cn(headerTh, "w-[130px] text-left")}>
-                          DETAIL
-                          <br />
-                          TRANSAKSI
+                        <th className={cn(headerTh, "w-[90px] text-left")}>
+                          DETAIL<br />TRANSAKSI
                         </th>
                       </tr>
                     </thead>
@@ -490,7 +488,7 @@ export default function LoanTransactionHistoryDialog({
                                 </td>
                               ) : null}
 
-                              <td className={cn(tdBase, "text-center")}>
+                              <td className={cn(tdBase, "w-[90px] text-center")}>
                                 <button
                                   type="button"
                                   onClick={() => {
