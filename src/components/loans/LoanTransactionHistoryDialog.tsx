@@ -69,6 +69,20 @@ const seed: Row[] = [
   },
   {
     angsuranKe: "",
+    periodeAngsuran: "05-2026 s/d 06-2026",
+    tanggal: "05-04-2026",
+    tipe: "Pembayaran 2 Tagihan",
+    nominal: "1.833.334",
+    angsuranPokok: "1.666.666",
+    angsuranBunga: "166.668",
+    hutangPokok: "0,00",
+    hutangBunga: "0,00",
+    denda: "0,00",
+    sisaPinjamanAkhir: "8.750.000",
+    keterangan: "Pembayaran dua billing secara bersamaan",
+  },
+  {
+    angsuranKe: "",
     periodeAngsuran: "08-2026",
     tanggal: "10-04-2026",
     tipe: "Pembayaran Angsuran",
@@ -130,10 +144,9 @@ export default function LoanTransactionHistoryDialog({
         return {
           ...seed[1],
           tanggal,
-          periodeAngsuran: "08-2026",
+          periodeAngsuran: saved.periodeTagihan ?? "06-2026",
           tipe: "Pembayaran Angsuran",
           keterangan: saved.keterangan,
-          periodeAngsuran: saved.periodeTagihan ?? "06-2026",
         };
       }),
     [savedRows],
