@@ -330,28 +330,34 @@ export default function LoanPaymentTransactionHistoryDialog({
                           Tipe<br />Transaksi
                         </th>
 
-                        <th className={cn(headerTh, "w-[120px] whitespace-nowrap")}>
-                          Nominal<br />Transaksi
+                        <th className={cn(headerTh, "w-[120px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Nominal</span>
+                          <span className="block">Transaksi</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[140px] whitespace-nowrap")}>
-                          Angsuran<br />Pokok
+                        <th className={cn(headerTh, "w-[140px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Angsuran</span>
+                          <span className="block">Pokok</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[140px] whitespace-nowrap")}>
-                          Angsuran<br />Bunga
+                        <th className={cn(headerTh, "w-[140px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Angsuran</span>
+                          <span className="block">Bunga</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap")}>
-                          Hutang<br />Pokok
+                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Hutang</span>
+                          <span className="block">Pokok</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap")}>
-                          Hutang<br />Bunga
+                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Hutang</span>
+                          <span className="block">Bunga</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[145px] whitespace-nowrap")}>
-                          Sisa Pinjaman<br />Akhir
+                        <th className={cn(headerTh, "w-[145px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Sisa Pinjaman</span>
+                          <span className="block">Akhir</span>
                         </th>
 
                         {showNoteColumn ? (
