@@ -25,10 +25,10 @@ export default function FieldTooltip({
           type="button"
           className={cn(
             "ml-2 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full",
-            "bg-black text-white",
-            "ring-1 ring-black/20 shadow-sm",
-            "outline-none transition hover:bg-slate-800",
-            "focus-visible:ring-4 focus-visible:ring-black/20",
+            "bg-blue-600 text-white",
+            "ring-1 ring-blue-600/25 shadow-sm",
+            "outline-none transition hover:bg-blue-700",
+            "focus-visible:ring-4 focus-visible:ring-blue-600/25",
             className,
           )}
           aria-label="Info"
