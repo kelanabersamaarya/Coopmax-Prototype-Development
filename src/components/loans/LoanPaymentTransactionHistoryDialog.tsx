@@ -292,22 +292,20 @@ export default function LoanPaymentTransactionHistoryDialog({
 
               <div className={cn("mt-2 overflow-hidden border-y border-slate-200", R)}>
                 <div className="safe-x-scroll bg-white">
-                  <table className="w-full min-w-[1100px] table-fixed border-collapse">
+                  <table className="w-auto min-w-[980px] table-fixed border-collapse">
                     <colgroup>
-                      <col className="w-[58px]" />
-                      <col className="w-[80px]" />
+                      <col className="w-[48px]" />
+                      <col className="w-[68px]" />
+                      <col className="w-[92px]" />
+                      <col className="w-[92px]" />
+                      <col className="w-[105px]" />
+                      <col className="w-[96px]" />
+                      <col className="w-[105px]" />
                       <col className="w-[105px]" />
                       <col className="w-[100px]" />
-                      <col className="w-[115px]" />
-                      <col className="w-[110px]" />
-                      <col className="w-[120px]" />
-                      <col className="w-[120px]" />
-                      <col className="w-[115px]" />
-                      <col className="w-[115px]" />
-                      <col className="w-[130px]" />
-                      <col className="w-[170px]" />
-                      {showNoteColumn ? <col className="w-[170px]" /> : null}
-                      <col className="w-[90px]" />
+                      <col className="w-[100px]" />
+                      <col className="w-[118px]" />
+                      {showNoteColumn ? <col className="w-[150px]" /> : null}
                     </colgroup>
                   <thead className="bg-white">
                     <tr className="border-b border-[#d5dce7]">
