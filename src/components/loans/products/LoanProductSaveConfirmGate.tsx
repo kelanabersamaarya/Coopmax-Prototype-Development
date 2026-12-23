@@ -63,7 +63,7 @@ export default function LoanProductSaveConfirmGate({
         notifyLoanProductsChanged();
         bypassRef.current = false;
         targetButtonRef.current = null;
-      }, 0);
+      }, 100);
     });
   }
 

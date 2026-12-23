@@ -36,8 +36,23 @@ export default function EKolektorTransactionTabs({
       if (!enabled) setActiveTab("simpanan");
     };
 
+    const handleStorage = (event: StorageEvent) => {
+      if (event.key === "dyad.loanProducts.v1" || event.key === "dyad.loanProducts.changed.at") {
+        syncLoanTab();
+      }
+    };
+    const handleMessage = (event: MessageEvent) => {
+      if (event.data?.type === "dyad.loanProducts.sync") syncLoanTab();
+    };
+
     window.addEventListener(LOAN_PRODUCTS_CHANGED_EVENT, syncLoanTab);
-    return () => window.removeEventListener(LOAN_PRODUCTS_CHANGED_EVENT, syncLoanTab);
+    window.addEventListener("storage", handleStorage);
+    window.addEventListener("message", handleMessage);
+    return () => {
+      window.removeEventListener(LOAN_PRODUCTS_CHANGED_EVENT, syncLoanTab);
+      window.removeEventListener("storage", handleStorage);
+      window.removeEventListener("message", handleMessage);
+    };
   }, []);
 
   const tabs = [

@@ -17,6 +17,8 @@ export type LoanProduct = {
 };
 
 const STORAGE_KEY = "dyad.loanProducts.v1";
+const SYNC_KEY = "dyad.loanProducts.changed.at";
+const SYNC_CHANNEL = "dyad.loanProducts.sync";
 
 export const LOAN_PRODUCTS_CHANGED_EVENT = "dyad.loanProducts.changed";
 
@@ -52,7 +54,10 @@ function safeParse<T>(value: string | null): T | null {
 
 export function notifyLoanProductsChanged() {
   if (typeof window === "undefined") return;
+  const changedAt = String(Date.now());
+  localStorage.setItem(SYNC_KEY, changedAt);
   window.dispatchEvent(new CustomEvent(LOAN_PRODUCTS_CHANGED_EVENT));
+  window.postMessage({ type: SYNC_CHANNEL, changedAt }, window.location.origin);
 }
 
 export function getLoanProducts(): LoanProduct[] {
