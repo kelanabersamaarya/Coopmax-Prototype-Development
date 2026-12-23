@@ -596,6 +596,9 @@ export default function LoanProductForm({
   const [collectorFees, setCollectorFees] = React.useState<CollectorFeeRow[]>(
     () => readArray<CollectorFeeRow>(savedConfig, "collectorFees", []),
   );
+  const [eKolektorEnabled, setEKolektorEnabled] = React.useState(() =>
+    readBool(savedConfig, "eKolektorEnabled", false),
+  );
 
   const [paymentLinkEnabled, setPaymentLinkEnabled] = React.useState(() =>
     readBool(savedConfig, "paymentLinkEnabled", false),
@@ -748,6 +751,7 @@ export default function LoanProductForm({
       aturCoaJenisBiaya,
       feeCoaValues,
       collectorFees,
+      eKolektorEnabled,
       paymentLinkEnabled: useInstallmentTable ? paymentLinkEnabled : false,
       paymentLinkPublishDate,
       paymentLinkExpiryDate,
@@ -1235,6 +1239,20 @@ export default function LoanProductForm({
 
       <div className="text-base font-semibold text-slate-900">
         Konfigurasi Kolektor
+      </div>
+
+      <div className="mt-4 grid gap-2 md:grid-cols-[240px_minmax(0,1fr)] md:items-center">
+        <label
+          htmlFor="loan-product-e-kolektor-enabled"
+          className="text-sm font-normal text-slate-900"
+        >
+          Pembayaran Angsuran via E-Kolektor
+        </label>
+        <Switch
+          id="loan-product-e-kolektor-enabled"
+          checked={eKolektorEnabled}
+          onCheckedChange={setEKolektorEnabled}
+        />
       </div>
 
       <div className="mt-4 grid gap-2 md:grid-cols-[240px_minmax(0,1fr)] md:items-center">
