@@ -599,7 +599,7 @@ export default function LoanProductForm({
     () => readArray<CollectorFeeRow>(savedConfig, "collectorFees", []),
   );
   const [eKolektorEnabled, setEKolektorEnabled] = React.useState(() =>
-    readBool(savedConfig, "eKolektorEnabled", false),
+    readBool(savedConfig, "eKolektorEnabled", isCreate ? true : false),
   );
 
   const [paymentLinkEnabled, setPaymentLinkEnabled] = React.useState(() =>
