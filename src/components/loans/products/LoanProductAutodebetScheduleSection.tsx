@@ -268,7 +268,7 @@ export default function LoanProductAutodebetScheduleSection() {
             key={term.id}
             className="grid gap-2 md:grid-cols-[240px_1fr] md:items-center"
           >
-            <div className="text-sm font-normal text-slate-900">
+            <div className="inline-flex items-center text-sm font-normal text-slate-900">
               {term.label}
               <FieldTooltip content={term.tooltip} />
             </div>
