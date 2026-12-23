@@ -4,6 +4,7 @@ import * as React from "react";
 import { useLocation } from "react-router-dom";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
+import { notifyLoanProductsChanged } from "@/lib/loanProductsStore";
 import LoanProductSaveSuccessModal from "@/components/loans/products/LoanProductSaveSuccessModal";
 
 export default function LoanProductSaveConfirmGate({
@@ -59,6 +60,7 @@ export default function LoanProductSaveConfirmGate({
       targetButtonRef.current?.click();
 
       window.setTimeout(() => {
+        notifyLoanProductsChanged();
         bypassRef.current = false;
         targetButtonRef.current = null;
       }, 0);

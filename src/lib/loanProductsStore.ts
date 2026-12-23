@@ -50,7 +50,7 @@ function safeParse<T>(value: string | null): T | null {
   }
 }
 
-function notifyLoanProductsChanged() {
+export function notifyLoanProductsChanged() {
   if (typeof window === "undefined") return;
   window.dispatchEvent(new CustomEvent(LOAN_PRODUCTS_CHANGED_EVENT));
 }
