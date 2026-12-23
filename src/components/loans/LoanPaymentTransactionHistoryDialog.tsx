@@ -255,6 +255,7 @@ export default function LoanPaymentTransactionHistoryDialog({
                   onChange={(e) => setDateEnd(e.target.value)}
                   placeholder="Tanggal akhir"
                   className={cn(inputCls, "w-full")}
+                />
 
                 <Button
                   onClick={() =>
