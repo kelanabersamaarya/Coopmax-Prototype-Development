@@ -218,7 +218,7 @@ export default function LoanProductAutodebetScheduleSection() {
         </div>
 
         {autodebetEnabled ? (
-          <div className="grid gap-2 md:grid-cols-[240px_minmax(0,1fr)] md:items-start">
+          <div className="hidden grid gap-2 md:grid-cols-[240px_minmax(0,1fr)] md:items-start">
             <div className="pt-1 text-sm font-normal text-slate-900">
               Ketentuan Jika Saldo Rekening Tidak Mencukupi
             </div>
