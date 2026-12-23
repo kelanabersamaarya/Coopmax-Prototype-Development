@@ -197,7 +197,7 @@ export default function LoanPaymentTransactionHistoryDialog({
       <DialogContent
         className={cn(
           "w-[calc(100vw-1rem)] sm:w-[calc(100vw-2.5rem)]",
-          "max-w-[1129px]",
+          "max-w-[1160px]",
           "max-h-[75vh]",
           "flex flex-col overflow-hidden",
           R,
