@@ -10,6 +10,7 @@ export type SavedLoanTransaction = {
   jenisTransaksi: string;
   nominal: string;
   denda: string;
+  periodeTagihan?: string;
 };
 
 const STORAGE_KEY = "astiti-loan-transactions";

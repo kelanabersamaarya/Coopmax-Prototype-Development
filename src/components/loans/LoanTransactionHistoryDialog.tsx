@@ -133,6 +133,7 @@ export default function LoanTransactionHistoryDialog({
           periodeAngsuran: "08-2026",
           tipe: "Pembayaran Angsuran",
           keterangan: saved.keterangan,
+          periodeAngsuran: saved.periodeTagihan ?? "06-2026",
         };
       }),
     [savedRows],

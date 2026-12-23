@@ -53,6 +53,7 @@ type BillTotals = {
   bunga: string;
   denda: string;
   total: string;
+  periodeTagihan?: string;
 };
 
 type InfoItem = {
@@ -1482,6 +1483,7 @@ export default function LoanInstallmentPaymentV2Table({
             row.nominalPokokKhusus ||
             "0,00",
           denda: row.nominalDendaKhusus || "0,00",
+          periodeTagihan: row.savedBillTotals?.periodeTagihan ?? "06-2026",
           keterangan:
             row.paymentMethod === "Pembayaran Khusus"
               ? row.keteranganKhusus

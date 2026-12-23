@@ -132,6 +132,7 @@ export type DaftarTagihanSavedTotals = {
   bunga: string;
   denda: string;
   total: string;
+  periodeTagihan: string;
 };
 
 const PENALTY_ROWS = 3;
@@ -176,11 +177,13 @@ function calculateSelectedTotals({
   let pokok = 0;
   let bunga = 0;
   let denda = 0;
+  const selectedPeriods: string[] = [];
 
   rows.forEach((row, idx) => {
     const checked = forceAll || selected[idx] === true;
     if (!checked) return;
 
+    selectedPeriods.push(row.jatuhTempo.slice(3).replace("-", "-"));
     pokok += parseIdrLike(row.tagihanPokok);
     bunga += parseIdrLike(row.tagihanBunga);
 
@@ -195,6 +198,10 @@ function calculateSelectedTotals({
     bunga: formatIdr0(bunga),
     denda: formatIdr0(denda),
     total: formatIdr0(pokok + bunga + denda),
+    periodeTagihan:
+      selectedPeriods.length > 1
+        ? `${selectedPeriods[0]} s/d ${selectedPeriods[selectedPeriods.length - 1]}`
+        : selectedPeriods[0] ?? "06-2026",
   };
 }
 
