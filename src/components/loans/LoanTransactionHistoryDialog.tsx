@@ -299,7 +299,7 @@ export default function LoanTransactionHistoryDialog({
                     <tr className="border-b border-[#d5dce7]">
                         <th className={cn(headerTh, "w-[58px] whitespace-nowrap")}>No.</th>
 
-                        <th className={cn(headerTh, "w-[52px] px-0 text-[10px] leading-tight")}>
+                        <th className={cn(headerTh, "w-[52px] px-0 text-[12px] leading-tight")}>
                           <span className="block">Angsuran</span>
                           <span className="block">Ke-</span>
                         </th>
@@ -390,7 +390,7 @@ export default function LoanTransactionHistoryDialog({
                                 {derivedNo}
                               </td>
 
-                              <td className={cn(tdBase, "w-[52px] px-0 text-[10px] text-slate-700 tabular-nums")}>
+                              <td className={cn(tdBase, "w-[52px] px-0 text-[12px] text-slate-700 tabular-nums")}>
                                 {derivedNo <= 5 ? derivedNo : "-"}
                               </td>
 
