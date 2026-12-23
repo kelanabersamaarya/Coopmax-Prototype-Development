@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
 type HistoryRow = { tanggal: string; angsuran: string; periode: string; tipe: string; nominal: string; pokok: string; bunga: string; hutangPokok: string; hutangBunga: string; sisa: string };
-const historyRows: HistoryRow[] = [{ tanggal: "23-12-2026", angsuran: "1", periode: "Desember 2026", tipe: "Bayar Angsuran", nominal: "929.166,66", pokok: "833.333,33", bunga: "95.833,33", hutangPokok: "0,00", hutangBunga: "0,00", sisa: "9.166.666,67" }];
+const historyRows: HistoryRow[] = [{ tanggal: "23-12-2026", angsuran: "1", periode: "25-08-2026", tipe: "Bayar Angsuran", nominal: "929.166,66", pokok: "833.333,33", bunga: "95.833,33", hutangPokok: "0,00", hutangBunga: "0,00", sisa: "9.166.666,67" }];
 function SortIcon({ active = false }: { active?: boolean }) { return <span className="ml-1 inline-flex flex-col leading-[7px] text-[#263957]"><ChevronUp className={active ? "h-3 w-3 text-[#283d60]" : "h-3 w-3"} /><ChevronDown className="h-3 w-3" /></span>; }
 
 export default function AnggotaTransactionHistoryDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
