@@ -886,9 +886,12 @@ export default function LoanProductForm({
 
         <FieldRow
           label={
-            <span className="inline-flex items-center">
-              Proses Denda Berulang (Recurring)
-              <FieldTooltip content={TT.recurringPenalty} />
+            <span className="inline-flex flex-col items-start">
+              <span>Proses Denda Berulang</span>
+              <span className="inline-flex items-center">
+                (Recurring)
+                <FieldTooltip content={TT.recurringPenalty} />
+              </span>
             </span>
           }
         >
@@ -1311,9 +1314,13 @@ export default function LoanProductForm({
       <div className={cn("mt-4 grid", style.gapClassName)}>
         <FieldRow
           label={
-            <span className="inline-flex items-center">
-              Tagihan Angsuran Menggunakan Tabel Angsuran
-              <FieldTooltip content={TT.tagihanMengikutiTabelAngsuran} />
+            <span className="inline-flex flex-col items-start">
+              <span>Tagihan Angsuran</span>
+              <span>Menggunakan Tabel</span>
+              <span className="inline-flex items-center">
+                Angsuran
+                <FieldTooltip content={TT.tagihanMengikutiTabelAngsuran} />
+              </span>
             </span>
           }
           className="loan-product-installment-table-toggle !grid"

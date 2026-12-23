@@ -67,9 +67,12 @@ const fields: FieldConfig[] = [
   {
     key: "coaSplitInterestRevenue",
     label: (
-      <span className="inline-flex items-center">
-        KP Pembagi Pendapatan Bunga
-        <FieldTooltip content="Diisi jika ingin pembukuan pendapatan Bunga dibagi ke KP ini." />
+      <span className="inline-flex flex-col items-start">
+        <span>KP Pembagi Pendapatan</span>
+        <span className="inline-flex items-center">
+          Bunga
+          <FieldTooltip content="Diisi jika ingin pembukuan pendapatan Bunga dibagi ke KP ini." />
+        </span>
       </span>
     ),
     hint: "Diisi jika ingin pembukuan pendapatan Bunga dibagi ke KP ini.",
