@@ -1248,7 +1248,10 @@ export default function LoanProductForm({
           htmlFor="loan-product-e-kolektor-enabled"
           className="text-sm font-normal text-slate-900"
         >
-          Pembayaran Angsuran via E-Kolektor
+          <span className="inline-flex items-center">
+            Pembayaran Angsuran via E-Kolektor
+            <FieldTooltip content="Jika diaktifkan maka rekening pinjaman yang menggunakan produk pinjaman ini tidak akan ditampilkan pada aplikasi E-Kolektor ketika melakukan transaksi pembayaran angsuran" />
+          </span>
         </label>
         <Switch
           id="loan-product-e-kolektor-enabled"
