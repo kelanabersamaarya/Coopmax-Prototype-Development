@@ -307,8 +307,8 @@ export default function LoanTransactionHistoryDialog({
                       <col className="w-[140px]" />
                       <col className="w-[140px]" />
                       <col className="w-[160px]" />
-                      <col className="w-[220px]" />
-                      {showNoteColumn ? <col className="w-[220px]" /> : null}
+                      <col className="w-[170px]" />
+                      {showNoteColumn ? <col className="w-[170px]" /> : null}
                       <col className="w-[130px]" />
                     </colgroup>
                   <thead className="bg-white">
@@ -367,10 +367,10 @@ export default function LoanTransactionHistoryDialog({
                           Akhir
                         </th>
 
-                        <th className={cn(headerTh, "w-[220px] whitespace-nowrap")}>Keterangan</th>
+                        <th className={cn(headerTh, "w-[170px] whitespace-nowrap")}>Keterangan</th>
 
                         {showNoteColumn ? (
-                          <th className={cn(headerTh, "w-[220px] whitespace-nowrap")}>Catatan</th>
+                          <th className={cn(headerTh, "w-[170px] whitespace-nowrap")}>Catatan</th>
                         ) : null}
 
                         <th className={cn(headerTh, "w-[130px] text-left")}>
@@ -484,14 +484,14 @@ export default function LoanTransactionHistoryDialog({
                                 {r.sisaPinjamanAkhir}
                               </td>
 
-                              <td className={cn(tdBase, "max-w-[220px] text-slate-700")}>
+                              <td className={cn(tdBase, "max-w-[170px] text-slate-700")}>
                                 <div className="whitespace-normal leading-snug">
                                   {r.keterangan || "-"}
                                 </div>
                               </td>
 
                               {showNoteColumn ? (
-                                <td className={cn(tdBase, "max-w-[220px] text-slate-700")}>
+                                <td className={cn(tdBase, "max-w-[170px] text-slate-700")}>
                                   <div className="whitespace-normal leading-snug">
                                     {r.keterangan || "-"}
                                   </div>
