@@ -294,11 +294,11 @@ export default function LoanPaymentTransactionHistoryDialog({
                 <div className="safe-x-scroll bg-white">
                   <table
                     className="table-fixed border-collapse"
-                    style={{ width: showNoteColumn ? 1210 : 1069 }}
+                    style={{ width: showNoteColumn ? 1270 : 1129 }}
                   >
                     <colgroup>
                       <col style={{ width: 38 }} />
-                      <col style={{ width: 42 }} />
+                      <col style={{ width: 72 }} />
                       <col style={{ width: 72 }} />
                       <col style={{ width: 82 }} />
                       <col style={{ width: 100 }} />
@@ -314,8 +314,9 @@ export default function LoanPaymentTransactionHistoryDialog({
                     <tr className="border-b border-[#d5dce7]">
                         <th className={cn(headerTh, "w-[38px] whitespace-nowrap")}>No.</th>
 
-                        <th className={cn(headerTh, "w-[42px] px-1 leading-tight whitespace-nowrap")}>
-                          Angsuran<br />Ke-
+                        <th className={cn(headerTh, "w-[72px] px-1 leading-tight whitespace-nowrap")}>
+                          <span className="block">Angsuran</span>
+                          <span className="block">Ke-</span>
                         </th>
 
                         <th className={cn(headerTh, "w-[72px] whitespace-nowrap")}>
