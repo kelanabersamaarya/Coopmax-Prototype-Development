@@ -33,5 +33,6 @@ import "./styles/loan-extension-method-reason-panel.css";
 import "./styles/loan-debt-hide-adjustment-hint.css";
 import "./styles/loan-debt-change-wizard.css";
 import "./styles/obs-operasional-table.css";
+import "./styles/hide-payment-link-section.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
