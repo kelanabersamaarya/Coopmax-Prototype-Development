@@ -1233,11 +1233,16 @@ export default function LoanProductForm({
 
       <Separator className="my-6 bg-slate-200/70" />
 
-      <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        <div className="text-base font-semibold text-slate-900">
-          Konfigurasi Kolektor
-        </div>
-        <Button onClick={addCollectorFee} className={style.addFeeButtonClassName}>
+      <div className="text-base font-semibold text-slate-900">
+        Konfigurasi Kolektor
+      </div>
+
+      <div className="mt-4 grid gap-2 md:grid-cols-[240px_minmax(0,1fr)] md:items-center">
+        <div className="text-sm font-normal text-slate-900">Fee Kolektor</div>
+        <Button
+          onClick={addCollectorFee}
+          className={style.addFeeButtonClassName}
+        >
           <Plus className={style.addFeeButtonIconClassName} />
           Tambah Fee Kolektor
         </Button>
