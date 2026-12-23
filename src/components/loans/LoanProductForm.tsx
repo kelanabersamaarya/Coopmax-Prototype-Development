@@ -103,7 +103,7 @@ type FormStyle = {
 const FORM_STYLE_BY_MODE: Record<LoanProductFormMode, FormStyle> = {
   create: {
     cardClassName:
-      "rounded-3xl border-slate-200/70 bg-white/85 p-5 shadow-sm backdrop-blur md:p-6",
+      "rounded-[10px] border-slate-200/70 bg-white/85 p-5 shadow-sm backdrop-blur md:p-6",
     gapClassName: "gap-5",
     inputClassName:
       "h-[30px] rounded-[5px] border-slate-200 bg-white text-[12.5px]",
@@ -129,7 +129,7 @@ const FORM_STYLE_BY_MODE: Record<LoanProductFormMode, FormStyle> = {
   },
   edit: {
     cardClassName:
-      "rounded-[5px] border-slate-200/70 bg-white/85 p-5 shadow-sm backdrop-blur md:p-6",
+      "rounded-[10px] border-slate-200/70 bg-white/85 p-5 shadow-sm backdrop-blur md:p-6",
     gapClassName: "gap-[15px]",
     inputClassName:
       "h-[30px] rounded-[5px] border-slate-200 bg-white text-[12.5px]",
