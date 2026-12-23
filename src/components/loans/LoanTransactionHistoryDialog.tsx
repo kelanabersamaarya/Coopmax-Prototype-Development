@@ -298,7 +298,7 @@ export default function LoanTransactionHistoryDialog({
                     <colgroup>
                       <col className="w-[58px]" />
                       <col className="w-[80px]" />
-                      <col className="w-[120px]" />
+                      <col className="w-[105px]" />
                       <col className="w-[100px]" />
                       <col className="w-[130px]" />
                       <col className="w-[110px]" />
@@ -319,10 +319,8 @@ export default function LoanTransactionHistoryDialog({
                           Angsuran<br />Ke-
                         </th>
 
-                        <th className={cn(headerTh)}>
-                          Periode
-                          <br />
-                          Tagihan
+                        <th className={cn(headerTh, "w-[105px]")}>
+                          Periode<br />Tagihan
                         </th>
 
                         <th className={cn(headerTh, "px-1")}>
@@ -401,7 +399,7 @@ export default function LoanTransactionHistoryDialog({
                                 {derivedNo <= 5 ? derivedNo : "-"}
                               </td>
 
-                              <td className={cn(tdBase, "text-slate-900 whitespace-nowrap")}>
+                              <td className={cn(tdBase, "w-[105px] text-slate-900 whitespace-nowrap")}>
                                 {r.periodeAngsuran}
                               </td>
 
