@@ -1239,13 +1239,15 @@ export default function LoanProductForm({
 
       <div className="mt-4 grid gap-2 md:grid-cols-[240px_minmax(0,1fr)] md:items-center">
         <div className="text-sm font-normal text-slate-900">Fee Kolektor</div>
-        <Button
-          onClick={addCollectorFee}
-          className={`${style.addFeeButtonClassName} justify-self-start`}
-        >
-          <Plus className={style.addFeeButtonIconClassName} />
-          Tambah Fee Kolektor
-        </Button>
+        <div className="flex justify-end">
+          <Button
+            onClick={addCollectorFee}
+            className={style.addFeeButtonClassName}
+          >
+            <Plus className={style.addFeeButtonIconClassName} />
+            Tambah Fee Kolektor
+          </Button>
+        </div>
       </div>
 
       <div className="mt-4 grid gap-3">
