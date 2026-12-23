@@ -161,7 +161,7 @@ export default function LoanTransactionHistoryDialog({
   const showingEnd = Math.min(filtered.length, page * pageSize);
 
   const headerTh =
-    "px-[8px] py-2.5 text-left text-[11px] font-extrabold uppercase tracking-wide text-[#263957]";
+    "px-[8px] py-2.5 text-left text-[12px] font-extrabold uppercase tracking-wide text-[#263957]";
   const tdBase = "px-[8px] py-2.5 text-[12px] font-normal text-[#173b70]";
 
   const selectTriggerCls = cn(
@@ -299,7 +299,7 @@ export default function LoanTransactionHistoryDialog({
                     <tr className="border-b border-[#d5dce7]">
                         <th className={cn(headerTh, "w-[58px] whitespace-nowrap")}>No.</th>
 
-                        <th className={cn(headerTh, "w-[52px] px-0 text-[12px] leading-tight")}>
+                        <th className={cn(headerTh, "w-[52px] px-0 leading-tight")}>
                           <span className="block">Angsuran</span>
                           <span className="block">Ke-</span>
                         </th>
@@ -390,7 +390,7 @@ export default function LoanTransactionHistoryDialog({
                                 {derivedNo}
                               </td>
 
-                              <td className={cn(tdBase, "w-[52px] px-0 text-[12px] text-slate-700 tabular-nums")}>
+                              <td className={cn(tdBase, "w-[52px] px-0 text-slate-700 tabular-nums")}>
                                 {derivedNo <= 5 ? derivedNo : "-"}
                               </td>
 
