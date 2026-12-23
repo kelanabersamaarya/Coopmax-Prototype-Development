@@ -243,19 +243,39 @@ export default function LoanPaymentTransactionHistoryDialog({
               </div>
 
               <div className="grid gap-3 md:grid-cols-[476px_476px_120px] md:items-center">
-                <Input
-                  value={dateStart}
-                  onChange={(e) => setDateStart(e.target.value)}
-                  placeholder="Tanggal awal"
-                  className={cn(inputCls, "w-full")}
-                />
+                <div className="relative">
+                  <Input
+                    value={dateStart}
+                    onChange={(e) => setDateStart(e.target.value)}
+                    placeholder="Tanggal awal"
+                    className={cn(inputCls, "w-full pr-10")}
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setDateStart("")}
+                    className="absolute inset-y-0 right-0 inline-flex w-8 items-center justify-center rounded-r-[5px] bg-[#7e93b3] text-white hover:bg-[#6f84a5]"
+                    aria-label="Hapus tanggal awal"
+                  >
+                    <X className="h-4 w-4 stroke-[3]" />
+                  </button>
+                </div>
 
-                <Input
-                  value={dateEnd}
-                  onChange={(e) => setDateEnd(e.target.value)}
-                  placeholder="Tanggal akhir"
-                  className={cn(inputCls, "w-full")}
-                />
+                <div className="relative">
+                  <Input
+                    value={dateEnd}
+                    onChange={(e) => setDateEnd(e.target.value)}
+                    placeholder="Tanggal akhir"
+                    className={cn(inputCls, "w-full pr-10")}
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setDateEnd("")}
+                    className="absolute inset-y-0 right-0 inline-flex w-8 items-center justify-center rounded-r-[5px] bg-[#7e93b3] text-white hover:bg-[#6f84a5]"
+                    aria-label="Hapus tanggal akhir"
+                  >
+                    <X className="h-4 w-4 stroke-[3]" />
+                  </button>
+                </div>
 
                 <Button
                   onClick={() =>
