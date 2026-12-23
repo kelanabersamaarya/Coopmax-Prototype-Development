@@ -31,7 +31,7 @@ import DaftarTagihanDialog, {
 } from "@/components/loans/DaftarTagihanDialog";
 import KhususDendaFieldWithInfo from "@/components/loans/KhususDendaFieldWithInfo";
 import LoanAccountPickerDialog from "@/components/loans/LoanAccountPickerDialog";
-import LoanTransactionHistoryDialog from "@/components/loans/LoanTransactionHistoryDialog";
+import LoanPaymentTransactionHistoryDialog from "@/components/loans/LoanPaymentTransactionHistoryDialog";
 import LoanTransactionSuccessModal from "@/components/loans/LoanTransactionSuccessModal";
 import PinjamanBulananTransactionFields from "@/components/loans/PinjamanBulananTransactionFields";
 import BorrowerMandatorySavingsInfo from "@/components/loans/BorrowerMandatorySavingsInfo";
@@ -1598,7 +1598,7 @@ export default function LoanInstallmentPaymentV2Table({
         onPick={onPick}
       />
 
-      <LoanTransactionHistoryDialog
+      <LoanPaymentTransactionHistoryDialog
         open={historyOpen}
         onOpenChange={setHistoryOpen}
         accountNo={historyAccountNo || ""}
