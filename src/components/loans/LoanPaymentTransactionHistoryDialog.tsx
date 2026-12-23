@@ -294,7 +294,7 @@ export default function LoanPaymentTransactionHistoryDialog({
                 <div className="safe-x-scroll bg-white">
                   <table
                     className="table-fixed border-collapse"
-                    style={{ width: showNoteColumn ? 1270 : 1129 }}
+                    style={{ width: showNoteColumn ? 1210 : 1069 }}
                   >
                     <colgroup>
                       <col style={{ width: 38 }} />
@@ -302,12 +302,12 @@ export default function LoanPaymentTransactionHistoryDialog({
                       <col style={{ width: 72 }} />
                       <col style={{ width: 82 }} />
                       <col style={{ width: 100 }} />
-                      <col style={{ width: 120 }} />
-                      <col style={{ width: 140 }} />
-                      <col style={{ width: 140 }} />
+                      <col style={{ width: 110 }} />
                       <col style={{ width: 125 }} />
                       <col style={{ width: 125 }} />
-                      <col style={{ width: 145 }} />
+                      <col style={{ width: 110 }} />
+                      <col style={{ width: 110 }} />
+                      <col style={{ width: 127 }} />
                       {showNoteColumn ? <col style={{ width: 141 }} /> : null}
                     </colgroup>
                   <thead className="bg-white">
@@ -333,32 +333,32 @@ export default function LoanPaymentTransactionHistoryDialog({
                           <span className="block">Transaksi</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[120px] whitespace-nowrap leading-tight")}>
+                        <th className={cn(headerTh, "w-[110px] whitespace-nowrap leading-tight")}>
                           <span className="block">Nominal</span>
                           <span className="block">Transaksi</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[140px] whitespace-nowrap leading-tight")}>
+                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap leading-tight")}>
                           <span className="block">Angsuran</span>
                           <span className="block">Pokok</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[140px] whitespace-nowrap leading-tight")}>
+                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap leading-tight")}>
                           <span className="block">Angsuran</span>
                           <span className="block">Bunga</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap leading-tight")}>
+                        <th className={cn(headerTh, "w-[110px] whitespace-nowrap leading-tight")}>
                           <span className="block">Hutang</span>
                           <span className="block">Pokok</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[125px] whitespace-nowrap leading-tight")}>
+                        <th className={cn(headerTh, "w-[110px] whitespace-nowrap leading-tight")}>
                           <span className="block">Hutang</span>
                           <span className="block">Bunga</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[145px] whitespace-nowrap leading-tight")}>
+                        <th className={cn(headerTh, "w-[127px] whitespace-nowrap leading-tight")}>
                           <span className="block">Sisa Pinjaman</span>
                           <span className="block">Akhir</span>
                         </th>
