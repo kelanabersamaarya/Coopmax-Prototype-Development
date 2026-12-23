@@ -300,8 +300,8 @@ export default function LoanPaymentTransactionHistoryDialog({
                       <col style={{ width: 38 }} />
                       <col style={{ width: 42 }} />
                       <col style={{ width: 72 }} />
-                      <col style={{ width: 72 }} />
-                      <col style={{ width: 90 }} />
+                      <col style={{ width: 82 }} />
+                      <col style={{ width: 100 }} />
                       <col style={{ width: 120 }} />
                       <col style={{ width: 140 }} />
                       <col style={{ width: 140 }} />
@@ -322,12 +322,14 @@ export default function LoanPaymentTransactionHistoryDialog({
                           Periode<br />Tagihan
                         </th>
 
-                        <th className={cn(headerTh, "w-[72px] px-1 whitespace-nowrap")}>
-                          Tanggal<br />Transaksi
+                        <th className={cn(headerTh, "w-[82px] px-1 whitespace-nowrap leading-tight")}>
+                          <span className="block">Tanggal</span>
+                          <span className="block">Transaksi</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[90px] whitespace-nowrap")}>
-                          Tipe<br />Transaksi
+                        <th className={cn(headerTh, "w-[100px] whitespace-nowrap leading-tight")}>
+                          <span className="block">Tipe</span>
+                          <span className="block">Transaksi</span>
                         </th>
 
                         <th className={cn(headerTh, "w-[120px] whitespace-nowrap leading-tight")}>
