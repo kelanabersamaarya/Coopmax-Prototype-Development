@@ -315,9 +315,8 @@ export default function LoanTransactionHistoryDialog({
                     <tr className="border-b border-[#d5dce7]">
                         <th className={cn(headerTh, "whitespace-nowrap")}>No.</th>
 
-                        <th className={cn(headerTh, "px-0 leading-tight")}>
-                          <span className="block">Angsuran</span>
-                          <span className="block">Ke-</span>
+                        <th className={cn(headerTh, "px-0 leading-tight whitespace-nowrap")}>
+                          Angsuran<br />Ke-
                         </th>
 
                         <th className={cn(headerTh)}>
