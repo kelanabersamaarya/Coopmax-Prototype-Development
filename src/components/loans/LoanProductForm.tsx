@@ -1241,7 +1241,7 @@ export default function LoanProductForm({
         <div className="text-sm font-normal text-slate-900">Fee Kolektor</div>
         <Button
           onClick={addCollectorFee}
-          className={style.addFeeButtonClassName}
+          className={`${style.addFeeButtonClassName} justify-self-start`}
         >
           <Plus className={style.addFeeButtonIconClassName} />
           Tambah Fee Kolektor
