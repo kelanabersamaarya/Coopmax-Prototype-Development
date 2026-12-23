@@ -313,6 +313,12 @@ export default function LoanTransactionHistoryDialog({
                           <span className="block whitespace-nowrap">Ke-</span>
                         </th>
 
+                        <th className={cn(headerTh, "w-[120px]")}>
+                          Periode
+                          <br />
+                          Tagihan
+                        </th>
+
                         <th className={cn(headerTh, "w-[120px] whitespace-nowrap")}>Tanggal</th>
 
                         <th className={cn(headerTh, "w-[170px]")}>
@@ -371,9 +377,9 @@ export default function LoanTransactionHistoryDialog({
                       {paged.length === 0 ? (
                         <tr>
                           <td
-                            colSpan={showNoteColumn ? 13 : 12}
-                            className="px-4 py-10 text-center text-sm text-slate-600"
-                          >
+                          colSpan={showNoteColumn ? 14 : 13}
+                          className="px-4 py-10 text-center text-sm text-slate-600"
+                        >
                             Tidak ada transaksi.
                           </td>
                         </tr>
@@ -395,6 +401,10 @@ export default function LoanTransactionHistoryDialog({
 
                               <td className={cn(tdBase, "text-slate-700 tabular-nums")}>
                                 {derivedNo <= 5 ? derivedNo : "-"}
+                              </td>
+
+                              <td className={cn(tdBase, "text-slate-900 whitespace-nowrap")}>
+                                {r.periodeAngsuran}
                               </td>
 
                               <td
