@@ -255,13 +255,15 @@ function FieldRow({
   label,
   hint,
   children,
+  className,
 }: {
   label: React.ReactNode;
   hint?: string;
   children: React.ReactNode;
+  className?: string;
 }) {
   return (
-    <div className="grid gap-2 md:grid-cols-[240px_1fr] md:items-start">
+    <div className={cn("grid gap-2 md:grid-cols-[240px_1fr] md:items-start", className)}>
       <div className="pt-1">
         <div className="text-sm font-normal text-slate-900">{label}</div>
         {hint ? <div className="mt-1 text-xs text-slate-500">{hint}</div> : null}
@@ -1308,8 +1310,10 @@ export default function LoanProductForm({
               <FieldTooltip content={TT.tagihanMengikutiTabelAngsuran} />
             </span>
           }
+          className="loan-product-installment-table-toggle !grid"
         >
           <Switch
+            id={`loan-product-installment-table-toggle-${mode}`}
             checked={useInstallmentTable}
             onCheckedChange={setUseInstallmentTable}
           />
