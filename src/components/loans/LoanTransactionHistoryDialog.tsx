@@ -295,22 +295,38 @@ export default function LoanTransactionHistoryDialog({
               <div className={cn("mt-2 overflow-hidden border-y border-slate-200", R)}>
                 <div className="safe-x-scroll bg-white">
                   <table className="w-full min-w-[1100px] table-fixed border-collapse">
+                    <colgroup>
+                      <col className="w-[58px]" />
+                      <col className="w-[52px]" />
+                      <col className="w-[120px]" />
+                      <col className="w-[100px]" />
+                      <col className="w-[170px]" />
+                      <col className="w-[140px]" />
+                      <col className="w-[150px]" />
+                      <col className="w-[150px]" />
+                      <col className="w-[140px]" />
+                      <col className="w-[140px]" />
+                      <col className="w-[160px]" />
+                      <col className="w-[220px]" />
+                      {showNoteColumn ? <col className="w-[220px]" /> : null}
+                      <col className="w-[130px]" />
+                    </colgroup>
                   <thead className="bg-white">
                     <tr className="border-b border-[#d5dce7]">
-                        <th className={cn(headerTh, "w-[58px] whitespace-nowrap")}>No.</th>
+                        <th className={cn(headerTh, "whitespace-nowrap")}>No.</th>
 
-                        <th className={cn(headerTh, "w-[52px] px-0 leading-tight")}>
+                        <th className={cn(headerTh, "px-0 leading-tight")}>
                           <span className="block">Angsuran</span>
                           <span className="block">Ke-</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[120px]")}>
+                        <th className={cn(headerTh)}>
                           Periode
                           <br />
                           Tagihan
                         </th>
 
-                        <th className={cn(headerTh, "w-[100px] px-1")}>
+                        <th className={cn(headerTh, "px-1")}>
                           Tanggal
                           <br />
                           Transaksi
@@ -392,19 +408,19 @@ export default function LoanTransactionHistoryDialog({
                                 {derivedNo}
                               </td>
 
-                              <td className={cn(tdBase, "w-[52px] px-0 text-slate-700 tabular-nums")}>
+                              <td className={cn(tdBase, "px-0 text-slate-700 tabular-nums")}>
                                 {derivedNo <= 5 ? derivedNo : "-"}
                               </td>
 
-                              <td className={cn(tdBase, "w-[120px] text-slate-900 whitespace-nowrap")}>
+                              <td className={cn(tdBase, "text-slate-900 whitespace-nowrap")}>
                                 {r.periodeAngsuran}
                               </td>
 
                               <td
                                 className={cn(
                                   tdBase,
-                                  "w-[100px] px-1 text-slate-900 tabular-nums whitespace-nowrap",
-                                )}
+                                  "px-1 text-slate-900 tabular-nums whitespace-nowrap",
+                                )
                               >
                                 {r.tanggal}
                               </td>
