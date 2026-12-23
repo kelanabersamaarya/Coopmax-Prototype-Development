@@ -320,7 +320,7 @@ export default function LoanProductBranchEditForm({
   }
 
   return (
-    <Card className="rounded-[10px] border-slate-200/70 bg-white/85 p-5 shadow-sm backdrop-blur md:p-6">
+    <Card className="rounded-[20px] border-slate-200/70 bg-white/85 p-5 shadow-sm backdrop-blur md:p-6">
       <div className="text-[16px] font-semibold text-slate-900">
         Konfigurasi Dasar Produk Pinjaman
       </div>
