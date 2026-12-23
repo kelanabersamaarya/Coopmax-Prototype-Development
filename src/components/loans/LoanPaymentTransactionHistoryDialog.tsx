@@ -159,8 +159,8 @@ export default function LoanPaymentTransactionHistoryDialog({
   const showingEnd = Math.min(filtered.length, page * pageSize);
 
   const headerTh =
-    "px-[8px] py-2.5 text-left text-[12px] font-extrabold uppercase tracking-wide text-[#263957]";
-  const tdBase = "px-[8px] py-2.5 text-[12px] font-normal text-[#173b70]";
+    "px-[12px] py-2.5 text-left text-[12px] font-extrabold uppercase tracking-wide text-[#263957]";
+  const tdBase = "px-[12px] py-2.5 text-[12px] font-normal text-[#173b70]";
 
   const selectTriggerCls = cn(
     H,
