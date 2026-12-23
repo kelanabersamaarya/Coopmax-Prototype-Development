@@ -600,14 +600,14 @@ function LoanActionButton({
       onClick={onClick}
       disabled={disabled}
       className={cn(
-        "inline-flex h-10 w-full items-center justify-center gap-3 rounded-[5px] px-4",
-        "bg-[#1aa0b5] text-[14px] font-semibold text-white ring-1 ring-[#1aa0b5]/25",
+        "inline-flex h-10 w-full items-center justify-center gap-2 rounded-[5px] px-2",
+        "bg-[#1aa0b5] text-[12px] font-semibold text-white ring-1 ring-[#1aa0b5]/25",
         "transition hover:bg-[#168ea0]",
         disabled ? "pointer-events-none opacity-60" : "",
       )}
     >
-      <Icon className="h-5 w-5" />
-      <span className="truncate">{label}</span>
+      <Icon className="h-5 w-5 shrink-0" />
+      <span className="whitespace-normal text-center leading-tight">{label}</span>
     </button>
   );
 }
