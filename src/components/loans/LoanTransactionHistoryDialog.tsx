@@ -300,7 +300,7 @@ export default function LoanTransactionHistoryDialog({
                       <col className="w-[52px]" />
                       <col className="w-[120px]" />
                       <col className="w-[100px]" />
-                      <col className="w-[170px]" />
+                      <col className="w-[130px]" />
                       <col className="w-[140px]" />
                       <col className="w-[150px]" />
                       <col className="w-[150px]" />
@@ -331,7 +331,7 @@ export default function LoanTransactionHistoryDialog({
                           Transaksi
                         </th>
 
-                        <th className={cn(headerTh, "w-[170px]")}>
+                        <th className={cn(headerTh, "w-[130px]")}>
                           Tipe
                           <br />
                           Transaksi
@@ -426,7 +426,7 @@ export default function LoanTransactionHistoryDialog({
 
                               <td className={cn(tdBase, "text-slate-900")}>
                                 <div className="whitespace-normal leading-snug">
-                                  {r.tipe}
+                                  Pembayaran Angsuran
                                 </div>
                               </td>
 
