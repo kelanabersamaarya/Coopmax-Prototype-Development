@@ -315,39 +315,39 @@ export default function LoanPaymentTransactionHistoryDialog({
                           Angsuran<br />Ke-
                         </th>
 
-                        <th className={cn(headerTh, "w-[105px]")}>
+                        <th className={cn(headerTh, "w-[92px] whitespace-nowrap")}>
                           Periode<br />Tagihan
                         </th>
 
-                        <th className={cn(headerTh, "px-1")}>
-                          Tanggal
-                          <br />
-                          Transaksi
+                        <th className={cn(headerTh, "w-[92px] px-1 whitespace-nowrap")}>
+                          Tanggal<br />Transaksi
                         </th>
 
-                        <th className={cn(headerTh, "w-[115px]")}>
+                        <th className={cn(headerTh, "w-[105px] whitespace-nowrap")}>
                           Tipe<br />Transaksi
                         </th>
 
-                        <th className={cn(headerTh, "w-[110px]")}>Nominal</th>
+                        <th className={cn(headerTh, "w-[96px] whitespace-nowrap")}>
+                          Nominal<br />Transaksi
+                        </th>
 
-                        <th className={cn(headerTh, "w-[120px]")}>
+                        <th className={cn(headerTh, "w-[105px] whitespace-nowrap")}>
                           Angsuran<br />Pokok
                         </th>
 
-                        <th className={cn(headerTh, "w-[120px] whitespace-nowrap")}>
+                        <th className={cn(headerTh, "w-[105px] whitespace-nowrap")}>
                           Angsuran<br />Bunga
                         </th>
 
-                        <th className={cn(headerTh, "w-[115px]")}>
+                        <th className={cn(headerTh, "w-[100px] whitespace-nowrap")}>
                           Hutang<br />Pokok
                         </th>
 
-                        <th className={cn(headerTh, "w-[115px]")}>
+                        <th className={cn(headerTh, "w-[100px] whitespace-nowrap")}>
                           Hutang<br />Bunga
                         </th>
 
-                        <th className={cn(headerTh, "w-[130px]")}>
+                        <th className={cn(headerTh, "w-[118px] whitespace-nowrap")}>
                           Sisa Pinjaman<br />Akhir
                         </th>
 
