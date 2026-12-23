@@ -330,10 +330,8 @@ export default function LoanTransactionHistoryDialog({
                           Pokok
                         </th>
 
-                        <th className={cn(headerTh, "w-[150px]")}>
-                          Angsuran
-                          <br />
-                          Bunga
+                        <th className={cn(headerTh, "w-[150px] whitespace-nowrap")}>
+                          Angsuran<br />Bunga
                         </th>
 
                         <th className={cn(headerTh, "w-[140px]")}>
