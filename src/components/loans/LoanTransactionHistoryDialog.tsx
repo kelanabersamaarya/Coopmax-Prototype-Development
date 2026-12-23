@@ -310,7 +310,11 @@ export default function LoanTransactionHistoryDialog({
                           Tagihan
                         </th>
 
-                        <th className={cn(headerTh, "w-[120px] whitespace-nowrap")}>Tanggal</th>
+                        <th className={cn(headerTh, "w-[120px]")}>
+                          Tanggal
+                          <br />
+                          Transaksi
+                        </th>
 
                         <th className={cn(headerTh, "w-[170px]")}>
                           Tipe
