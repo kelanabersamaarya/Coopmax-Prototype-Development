@@ -180,7 +180,7 @@ export default function LoanPaymentTransactionHistoryDialog({
 
   const btnCariCls = cn(
     H,
-    "px-4",
+    "w-[120px] px-2",
     R,
     "bg-[#7e93b3] text-white hover:bg-[#6f84a5]",
   );
@@ -242,7 +242,7 @@ export default function LoanPaymentTransactionHistoryDialog({
                 Tanggal Transaksi
               </div>
 
-              <div className="grid gap-3 md:grid-cols-[390px_390px_auto] md:items-center">
+              <div className="grid gap-3 md:grid-cols-[390px_390px_120px] md:items-center">
                 <Input
                   value={dateStart}
                   onChange={(e) => setDateStart(e.target.value)}
