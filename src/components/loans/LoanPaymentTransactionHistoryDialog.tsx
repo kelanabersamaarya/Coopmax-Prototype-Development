@@ -242,20 +242,19 @@ export default function LoanPaymentTransactionHistoryDialog({
                 Tanggal Transaksi
               </div>
 
-              <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] md:items-center">
+              <div className="grid gap-3 md:grid-cols-[390px_390px_auto] md:items-center">
                 <Input
                   value={dateStart}
                   onChange={(e) => setDateStart(e.target.value)}
                   placeholder="Tanggal awal"
-                  className={cn(inputCls)}
+                  className={cn(inputCls, "w-full")}
                 />
 
                 <Input
                   value={dateEnd}
                   onChange={(e) => setDateEnd(e.target.value)}
                   placeholder="Tanggal akhir"
-                  className={cn(inputCls)}
-                />
+                  className={cn(inputCls, "w-full")}
 
                 <Button
                   onClick={() =>
