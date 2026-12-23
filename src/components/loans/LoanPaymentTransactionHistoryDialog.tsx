@@ -295,7 +295,7 @@ export default function LoanPaymentTransactionHistoryDialog({
                   <table className="w-auto min-w-[980px] table-fixed border-collapse">
                     <colgroup>
                       <col className="w-[48px]" />
-                      <col className="w-[68px]" />
+                      <col className="w-[52px]" />
                       <col className="w-[92px]" />
                       <col className="w-[92px]" />
                       <col className="w-[105px]" />
@@ -311,7 +311,7 @@ export default function LoanPaymentTransactionHistoryDialog({
                     <tr className="border-b border-[#d5dce7]">
                         <th className={cn(headerTh, "whitespace-nowrap")}>No.</th>
 
-                        <th className={cn(headerTh, "px-2 leading-tight whitespace-nowrap")}>
+                        <th className={cn(headerTh, "w-[52px] px-1 leading-tight whitespace-nowrap")}>
                           Angsuran<br />Ke-
                         </th>
 
