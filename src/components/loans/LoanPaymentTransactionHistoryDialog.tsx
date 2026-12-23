@@ -235,14 +235,14 @@ export default function LoanPaymentTransactionHistoryDialog({
           <Separator className="bg-slate-200" />
 
           <div
-            className="min-h-0 flex-1 overflow-y-auto px-6 py-8"
+            className="min-h-0 flex-1 overflow-y-auto px-4 py-8"
           >
             <div className="grid gap-3">
               <div className="text-[13px] font-medium text-[#173b70]">
                 Tanggal Transaksi
               </div>
 
-              <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] md:items-center">
+              <div className="grid gap-3 md:max-w-[760px] md:grid-cols-[minmax(0,280px)_minmax(0,280px)_auto] md:items-center">
                 <Input
                   value={dateStart}
                   onChange={(e) => setDateStart(e.target.value)}
