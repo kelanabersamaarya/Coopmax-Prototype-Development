@@ -86,7 +86,7 @@ export default function LoanInstallmentPaymentV2({
           </div>
         </div>
 
-        <Card className="mx-auto mt-6 max-w-[920px] overflow-hidden rounded-3xl border-slate-200/70 bg-white/90 p-0 shadow-sm backdrop-blur">
+        <Card className="mt-6 overflow-hidden rounded-3xl border-slate-200/70 bg-white/90 p-0 shadow-sm backdrop-blur">
           {/* Default halaman 12px, tapi TIDAK memaksa semua child */}
           <div className="text-[12px]">
             <div className="px-6 py-6 sm:px-8">
