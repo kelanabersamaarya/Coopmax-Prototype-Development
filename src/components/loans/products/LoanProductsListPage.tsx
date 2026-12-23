@@ -22,7 +22,6 @@ import {
   deriveLoanProductCode,
   getLoanProductBillingLabel,
   LOAN_PRODUCT_METHOD_FILTER_OPTIONS,
-  LOAN_PRODUCT_PAGE_SIZE_OPTIONS,
   LOAN_PRODUCT_STATUS_FILTER_OPTIONS,
   type StatusFilter,
 } from "@/components/loans/products/loan-product-list-utils";
@@ -56,7 +55,7 @@ export default function LoanProductsListPage({
   const products = React.useMemo(() => getLoanProducts(), []);
   const displayTitle = cleanProductListTitle(title);
 
-  const [pageSize, setPageSize] = React.useState<number>(20);
+  const [pageSize, setPageSize] = React.useState<number>(3);
   const [page, setPage] = React.useState<number>(1);
 
   const [qCode, setQCode] = React.useState("");
@@ -71,24 +70,26 @@ export default function LoanProductsListPage({
     const methodQ = method;
     const maxRate = rateMax.trim() === "" ? null : Number(rateMax);
 
-    return products.filter((p) => {
-      const code = deriveLoanProductCode(p).toLowerCase();
-      const name = p.name.toLowerCase();
-      const methodLabel = getLoanProductBillingLabel(p.billingScheme);
+    return products
+      .filter((p) => {
+        const code = deriveLoanProductCode(p).toLowerCase();
+        const name = p.name.toLowerCase();
+        const methodLabel = getLoanProductBillingLabel(p.billingScheme);
 
-      const okCode = codeQ ? code.includes(codeQ) : true;
-      const okName = nameQ ? name.includes(nameQ) : true;
-      const okMethod = methodQ === "Semua" ? true : methodLabel === methodQ;
-      const okRate =
-        maxRate === null || Number.isNaN(maxRate)
-          ? true
-          : p.interestRateYearly <= maxRate;
+        const okCode = codeQ ? code.includes(codeQ) : true;
+        const okName = nameQ ? name.includes(nameQ) : true;
+        const okMethod = methodQ === "Semua" ? true : methodLabel === methodQ;
+        const okRate =
+          maxRate === null || Number.isNaN(maxRate)
+            ? true
+            : p.interestRateYearly <= maxRate;
 
-      const rowStatus: StatusFilter = "Aktif";
-      const okStatus = status === "Semua" ? true : rowStatus === status;
+        const rowStatus: StatusFilter = "Aktif";
+        const okStatus = status === "Semua" ? true : rowStatus === status;
 
-      return okCode && okName && okMethod && okRate && okStatus;
-    });
+        return okCode && okName && okMethod && okRate && okStatus;
+      })
+      .slice(0, 3);
   }, [products, qCode, qName, method, rateMax, status]);
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -154,7 +155,7 @@ export default function LoanProductsListPage({
                 <SelectValue />
               </SelectTrigger>
               <SelectContent className="rounded-xl border-slate-200">
-                {LOAN_PRODUCT_PAGE_SIZE_OPTIONS.map((n) => (
+                {[3].map((n) => (
                   <SelectItem key={n} value={String(n)}>
                     {n}
                   </SelectItem>
