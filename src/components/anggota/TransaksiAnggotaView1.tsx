@@ -20,6 +20,7 @@ import SectionHighlightWide from "@/components/anggota/SectionHighlightWide";
 import InformasiRekeningHeader from "@/components/anggota/InformasiRekeningHeader";
 import AnggotaTransactionPagination from "@/components/anggota/AnggotaTransactionPagination";
 import { toast } from "sonner";
+import AnggotaTransactionHistoryDialog from "@/components/anggota/AnggotaTransactionHistoryDialog";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -149,6 +150,7 @@ export default function TransaksiAnggotaView1({ nasabah, pageSize: pageSizeProp 
   const isPelunasanMode = isPelunasan(jenisTransaksi);
   const isRegulerMode = isReguler(jenisTransaksi);
   const isKhususMode = isKhusus(jenisTransaksi);
+  const [historyOpen, setHistoryOpen] = React.useState(false);
 
   const hideInterestCols = isPokokOnly(jenisTransaksi);
   const interestOnlyCols = isBungaOnly(jenisTransaksi);
@@ -304,9 +306,11 @@ export default function TransaksiAnggotaView1({ nasabah, pageSize: pageSizeProp 
   const applyCompactOverrides = compactRowsForView2 && !isPenurunanBakiDebetMode;
 
   return (
-    <div className="w-full px-0">
-      <div className="space-y-5">
-        <div className="flex items-center justify-between gap-3">
+    <>
+      <AnggotaTransactionHistoryDialog open={historyOpen} onOpenChange={setHistoryOpen} />
+      <div className="w-full px-0">
+        <div className="space-y-5">
+          <div className="flex items-center justify-between gap-3">
           <AnggotaAccountTabs active="pinjaman" onChange={() => {}} />
         </div>
 
@@ -337,7 +341,7 @@ export default function TransaksiAnggotaView1({ nasabah, pageSize: pageSizeProp 
                 </DropdownMenuTrigger>
 
                 <DropdownMenuContent align="end" className="w-72 rounded-[5px] border-slate-200 p-1">
-                  <DropdownMenuItem className="rounded-[5px]" onClick={() => toast("Riwayat Transaksi (prototype)")}>
+                  <DropdownMenuItem className="rounded-[5px]" onClick={() => setHistoryOpen(true)}>
                     <History className="mr-2 h-4 w-4" />Riwayat Transaksi
                   </DropdownMenuItem>
                   <DropdownMenuItem className="rounded-[5px]" onClick={() => toast("Simulasi Tunggakan (prototype)")}>
@@ -508,8 +512,9 @@ export default function TransaksiAnggotaView1({ nasabah, pageSize: pageSizeProp 
           </div>
 
           <div className="sr-only">{nasabah.nama}</div>
+          </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }

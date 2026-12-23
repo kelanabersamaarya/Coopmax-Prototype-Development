@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Search, History } from "lucide-react";
 import { toast } from "sonner";
+import AnggotaTransactionHistoryDialog from "@/components/anggota/AnggotaTransactionHistoryDialog";
 import NasabahPickerDialog, {
   type Nasabah,
 } from "@/components/anggota/NasabahPickerDialog";
@@ -13,6 +14,7 @@ import TransaksiAnggotaView3 from "@/components/anggota/TransaksiAnggotaView3";
 export default function AnggotaTransaksi() {
   const [query, setQuery] = React.useState("");
   const [open, setOpen] = React.useState(false);
+  const [historyOpen, setHistoryOpen] = React.useState(false);
   const [selected, setSelected] = React.useState<Nasabah | null>(null);
 
   const showView1 = selected?.nama === "Gaby";
@@ -22,6 +24,7 @@ export default function AnggotaTransaksi() {
 
   return (
     <div className="min-h-[calc(100vh-2rem)] overflow-hidden rounded-3xl bg-white/70 p-4 shadow-sm ring-1 ring-slate-200/70 backdrop-blur md:p-6">
+      <AnggotaTransactionHistoryDialog open={historyOpen} onOpenChange={setHistoryOpen} />
       <NasabahPickerDialog
         open={open}
         onOpenChange={setOpen}
@@ -60,11 +63,7 @@ export default function AnggotaTransaksi() {
             </Button>
 
             <Button
-              onClick={() =>
-                toast("Riwayat Transaksi (prototype)", {
-                  description: "Halaman riwayat belum dibuat.",
-                })
-              }
+              onClick={() => setHistoryOpen(true)}
               className="h-11 rounded-[5px] bg-[hsl(var(--app-accent))] px-5 text-white hover:bg-[hsl(var(--app-accent-2))]"
             >
               <History className="mr-2 h-4 w-4" />

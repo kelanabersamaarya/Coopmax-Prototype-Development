@@ -20,6 +20,7 @@ import SectionHighlightWide from "@/components/anggota/SectionHighlightWide";
 import InformasiRekeningHeader from "@/components/anggota/InformasiRekeningHeader";
 import AnggotaTransactionPagination from "@/components/anggota/AnggotaTransactionPagination";
 import { toast } from "sonner";
+import AnggotaTransactionHistoryDialog from "@/components/anggota/AnggotaTransactionHistoryDialog";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -194,6 +195,7 @@ export default function TransaksiAnggotaView2({
   const isPelunasanMode = isPelunasan(jenisTransaksi);
   const isRegulerMode = isReguler(jenisTransaksi);
   const isKhususMode = isKhusus(jenisTransaksi);
+  const [historyOpen, setHistoryOpen] = React.useState(false);
 
   const penaltyOnlyCols = isPenaltyOnly(jenisTransaksi);
   const feeOnlyCols = jenisTransaksi === TX.BIAYA_LAINNYA;
@@ -372,8 +374,10 @@ export default function TransaksiAnggotaView2({
   );
 
   return (
-    <div className="w-full px-0">
-      <div className="space-y-5">
+    <>
+      <AnggotaTransactionHistoryDialog open={historyOpen} onOpenChange={setHistoryOpen} />
+      <div className="w-full px-0">
+        <div className="space-y-5">
         <AnggotaAccountTabs active="pinjaman" onChange={() => {}} />
 
         <div className="space-y-4">
@@ -411,7 +415,7 @@ export default function TransaksiAnggotaView2({
                 >
                   <DropdownMenuItem
                     className="rounded-[5px]"
-                    onClick={() => toast("Riwayat Transaksi (prototype)")}
+                    onClick={() => setHistoryOpen(true)}
                   >
                     <History className="mr-2 h-4 w-4" />
                     Riwayat Transaksi
@@ -551,8 +555,9 @@ export default function TransaksiAnggotaView2({
           </div>
 
           <div className="sr-only">{nasabah.nama}</div>
+          </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
