@@ -297,7 +297,7 @@ export default function LoanTransactionHistoryDialog({
                   <table className="w-full min-w-[1100px] table-fixed border-collapse">
                     <colgroup>
                       <col className="w-[58px]" />
-                      <col className="w-[52px]" />
+                      <col className="w-[64px]" />
                       <col className="w-[120px]" />
                       <col className="w-[100px]" />
                       <col className="w-[130px]" />
