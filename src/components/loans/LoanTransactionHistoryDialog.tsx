@@ -328,12 +328,12 @@ export default function LoanTransactionHistoryDialog({
 
               <div className={cn("mt-2 overflow-hidden border-y border-slate-200", R)}>
                 <div className="safe-x-scroll bg-white">
-                  <table className="w-full min-w-[1145px] table-fixed border-collapse">
+                  <table className="w-full min-w-[1125px] table-fixed border-collapse">
                     <colgroup>
                       <col className="w-[58px]" />
                       <col className="w-[80px]" />
                       <col className="w-[100px]" />
-                      <col className="w-[150px]" />
+                      <col className="w-[130px]" />
                       <col className="w-[115px]" />
                       <col className="w-[110px]" />
                       <col className="w-[120px]" />
@@ -359,7 +359,7 @@ export default function LoanTransactionHistoryDialog({
                           Transaksi
                         </th>
 
-                        <th className={cn(headerTh, "w-[150px] whitespace-nowrap")}>
+                        <th className={cn(headerTh, "w-[130px] whitespace-nowrap")}>
                           Periode<br />Tagihan
                         </th>
 
@@ -440,7 +440,7 @@ export default function LoanTransactionHistoryDialog({
                                 {r.tanggal}
                               </td>
 
-                              <td className={cn(tdBase, "w-[150px] text-slate-900 whitespace-nowrap")}>
+                              <td className={cn(tdBase, "w-[130px] text-slate-900 whitespace-nowrap")}>
                                 {r.periodeAngsuran}
                               </td>
 
