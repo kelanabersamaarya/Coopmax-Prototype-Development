@@ -40,7 +40,7 @@ type Row = {
 const seed: Row[] = [
   {
     angsuranKe: "",
-    periodeAngsuran: "25-08-2026",
+    periodeAngsuran: "08-2026",
     tanggal: "20-04-2026",
     tipe: "Pemutihan Pinjaman",
     nominal: "0,00",
@@ -55,7 +55,7 @@ const seed: Row[] = [
   },
   {
     angsuranKe: "",
-    periodeAngsuran: "25-08-2026",
+    periodeAngsuran: "08-2026",
     tanggal: "17-04-2026",
     tipe: "Pembayaran Angsuran",
     nominal: "79.861",
@@ -69,7 +69,7 @@ const seed: Row[] = [
   },
   {
     angsuranKe: "",
-    periodeAngsuran: "25-08-2026",
+    periodeAngsuran: "08-2026",
     tanggal: "10-04-2026",
     tipe: "Pembayaran Angsuran",
     nominal: "500.000",
@@ -130,7 +130,7 @@ export default function LoanTransactionHistoryDialog({
         return {
           ...seed[1],
           tanggal,
-          periodeAngsuran: "25-08-2026",
+          periodeAngsuran: "08-2026",
           tipe: "Pembayaran Angsuran",
           keterangan: saved.keterangan,
         };
