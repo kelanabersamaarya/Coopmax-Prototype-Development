@@ -85,13 +85,6 @@ const seed: Row[] = [
 
 const R = "rounded-[5px]";
 const H = "h-[30px]";
-const INSTALLMENT_PERIODS = [
-  "Januari 2026",
-  "Februari 2026",
-  "Maret 2026",
-  "April 2026",
-  "Mei 2026",
-];
 
 export default function LoanTransactionHistoryDialog({
   open,
@@ -130,16 +123,14 @@ export default function LoanTransactionHistoryDialog({
 
   const transactionRows = React.useMemo(
     () =>
-      savedRows.map((saved, index) => {
+      savedRows.map((saved) => {
         const tanggal = saved.transactionNo
           .slice(3, 9)
           .replace(/(\d{2})(\d{2})(\d{2})/, "$1-$2-20$3");
         return {
           ...seed[1],
           tanggal,
-          periodeAngsuran: INSTALLMENT_PERIODS[
-            Math.min(index, INSTALLMENT_PERIODS.length - 1)
-          ],
+          periodeAngsuran: "25-08-2026",
           tipe: "Pembayaran Angsuran",
           keterangan: saved.keterangan,
         };
