@@ -31,8 +31,7 @@ export default function FieldTooltip({
             "focus-visible:ring-4 focus-visible:ring-blue-600/25",
             className,
           )}
-          aria-label="Info"
-          title="Info"
+          aria-label="Bantuan"
         >
           <HelpCircle className={cn("h-3.5 w-3.5", iconClassName)} />
         </button>
