@@ -22,7 +22,7 @@ export default function SidebarPinjamanMenu() {
   const [open, setOpen] = React.useState<boolean>(isActive);
 
   React.useEffect(() => {
-    if (isActive) setOpen(true);
+    setOpen(isActive);
   }, [isActive]);
 
   function isItemActive(item: { to: string }) {
