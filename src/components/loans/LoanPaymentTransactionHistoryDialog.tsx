@@ -294,12 +294,12 @@ export default function LoanPaymentTransactionHistoryDialog({
                 <div className="safe-x-scroll bg-white">
                   <table
                     className="table-fixed border-collapse"
-                    style={{ width: showNoteColumn ? 1210 : 1069 }}
+                    style={{ width: showNoteColumn ? 1238 : 1097 }}
                   >
                     <colgroup>
                       <col style={{ width: 38 }} />
                       <col style={{ width: 72 }} />
-                      <col style={{ width: 72 }} />
+                      <col style={{ width: 100 }} />
                       <col style={{ width: 82 }} />
                       <col style={{ width: 100 }} />
                       <col style={{ width: 110 }} />
@@ -319,8 +319,9 @@ export default function LoanPaymentTransactionHistoryDialog({
                           <span className="block">Ke-</span>
                         </th>
 
-                        <th className={cn(headerTh, "w-[72px] whitespace-nowrap")}>
-                          Periode<br />Tagihan
+                        <th className={cn(headerTh, "w-[100px] whitespace-nowrap")}>
+                          <span className="block">Periode</span>
+                          <span className="block">Tagihan</span>
                         </th>
 
                         <th className={cn(headerTh, "w-[82px] px-1 whitespace-nowrap leading-tight")}>
@@ -396,7 +397,8 @@ export default function LoanPaymentTransactionHistoryDialog({
                                 {derivedNo <= 5 ? derivedNo : "-"}
                               </td>
 
-                              <td className={cn(tdBase, "w-[105px] text-slate-900 whitespace-nowrap")}>
+                              <td className={cn(tdBase, "w-[100px] text-slate-900 whitespace-nowrap")}
+                              >
                                 {r.periodeAngsuran}
                               </td>
 
