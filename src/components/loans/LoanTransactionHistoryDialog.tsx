@@ -420,7 +420,7 @@ export default function LoanTransactionHistoryDialog({
                                 className={cn(
                                   tdBase,
                                   "px-1 text-slate-900 tabular-nums whitespace-nowrap",
-                                )
+                                )}
                               >
                                 {r.tanggal}
                               </td>
