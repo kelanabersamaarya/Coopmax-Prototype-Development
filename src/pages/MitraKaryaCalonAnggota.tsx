@@ -57,11 +57,11 @@ export default function MitraKaryaCalonAnggota() {
             <thead>
               <tr className="text-[12px] font-bold uppercase text-[#092961]">
                 <th className="px-3 pb-2">No.</th>
-                {headers.map((header) => <th key={header} className="px-3 pb-2 align-top"><span className="flex min-h-8 items-start justify-between gap-2 leading-4">{header}<span className="inline-flex shrink-0 flex-col"><ChevronUp className="h-3.5 w-3.5" strokeWidth={3}/><ChevronDown className="-mt-1 h-3.5 w-3.5" strokeWidth={3}/></span></span></th>)}
+                {headers.map((header) => <th key={header} className="px-3 pb-2 align-middle"><span className="flex min-h-8 items-center justify-between gap-2 leading-4">{header}<span className="inline-flex shrink-0 flex-col"><ChevronUp className="h-3.5 w-3.5" strokeWidth={3}/><ChevronDown className="-mt-1 h-3.5 w-3.5" strokeWidth={3}/></span></span></th>)}
               </tr>
               <tr className="border-b border-slate-300">
-                <th />
-                {headers.map((header, index) => <th key={header} className="px-3 pb-2">{index === 6 ? <Select value={verification} onValueChange={setVerification}><SelectTrigger className={cn(inputClass, "w-full px-2")}><SelectValue /></SelectTrigger><SelectContent><SelectItem value="semua">-- Semua --</SelectItem><SelectItem value="terverifikasi">Terverifikasi</SelectItem><SelectItem value="belum">Belum Terverifikasi</SelectItem></SelectContent></Select> : <Input value={index < 2 ? query : ""} onChange={index < 2 ? (event) => setQuery(event.target.value) : undefined} className={inputClass}/>}</th>)}
+                <th className="align-middle" />
+                {headers.map((header, index) => <th key={header} className="px-3 pb-2 align-middle">{index === 6 ? <Select value={verification} onValueChange={setVerification}><SelectTrigger className={cn(inputClass, "w-full px-2")}><SelectValue /></SelectTrigger><SelectContent><SelectItem value="semua">-- Semua --</SelectItem><SelectItem value="terverifikasi">Terverifikasi</SelectItem><SelectItem value="belum">Belum Terverifikasi</SelectItem></SelectContent></Select> : <Input value={index < 2 ? query : ""} onChange={index < 2 ? (event) => setQuery(event.target.value) : undefined} className={inputClass}/>}</th>)}
               </tr>
             </thead>
             <tbody>
