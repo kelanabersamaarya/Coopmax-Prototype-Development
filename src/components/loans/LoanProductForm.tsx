@@ -113,7 +113,7 @@ const FORM_STYLE_BY_MODE: Record<LoanProductFormMode, FormStyle> = {
       "h-[30px] rounded-[5px] border-slate-200 bg-white text-[12.5px]",
     selectContentClassName: "rounded-[10px] border-slate-200",
     feeRowClassName:
-      "grid gap-3 rounded-2xl bg-white p-4 ring-1 ring-slate-200 md:grid-cols-[1.05fr_1.05fr_1.25fr_1.25fr_0.75fr_56px] md:items-end",
+      "grid gap-3 rounded-2xl bg-white p-4 md:grid-cols-[1.05fr_1.05fr_1.25fr_1.25fr_0.75fr_56px] md:items-end",
     feeInputClassName:
       "h-11 rounded-xl border-slate-200 bg-white text-[12.5px]",
     feeSelectTriggerClassName:
@@ -139,7 +139,7 @@ const FORM_STYLE_BY_MODE: Record<LoanProductFormMode, FormStyle> = {
       "h-[30px] rounded-[5px] border-slate-200 bg-white text-[12.5px]",
     selectContentClassName: "rounded-[10px] border-slate-200",
     feeRowClassName:
-      "grid gap-3 rounded-[5px] bg-white p-4 ring-1 ring-slate-200 md:grid-cols-[1.05fr_1.05fr_1.25fr_1.25fr_0.75fr_56px] md:items-end",
+      "grid gap-3 rounded-[5px] bg-white p-4 md:grid-cols-[1.05fr_1.05fr_1.25fr_1.25fr_0.75fr_56px] md:items-end",
     feeInputClassName:
       "h-[30px] rounded-[5px] border-slate-200 bg-white text-[12.5px]",
     feeSelectTriggerClassName:
