@@ -52,8 +52,8 @@ export default function MitraKaryaCalonAnggota() {
       <section className="mt-5 overflow-hidden rounded-[20px] bg-white p-4 shadow-[0_4px_22px_rgba(49,65,105,0.06)] sm:p-5">
         <div className="mb-4 flex items-center gap-2 text-[13px] text-slate-700">Tampilkan <Select value={pageSize} onValueChange={setPageSize}><SelectTrigger className="h-7 w-[46px] rounded-[5px] border-slate-300 px-2 text-[12px] shadow-none"><SelectValue /></SelectTrigger><SelectContent><SelectItem value="10">10</SelectItem><SelectItem value="20">20</SelectItem><SelectItem value="50">50</SelectItem></SelectContent></Select> entri</div>
         <div className="overflow-x-auto pb-2">
-          <table className="w-full min-w-[1005px] table-fixed border-collapse text-left text-[12px]">
-            <colgroup><col className="w-[42px]" /><col className="w-[92px]" /><col className="w-[190px]" /><col className="w-[112px]" /><col className="w-[125px]" /><col className="w-[155px]" /><col /><col className="w-[140px]" /><col className="w-[78px]" /></colgroup>
+          <table className="w-full min-w-[965px] table-fixed border-collapse text-left text-[12px]">
+            <colgroup><col className="w-[42px]" /><col className="w-[92px]" /><col className="w-[150px]" /><col className="w-[112px]" /><col className="w-[125px]" /><col className="w-[155px]" /><col /><col className="w-[140px]" /><col className="w-[78px]" /></colgroup>
             <thead>
               <tr className="text-[12px] font-bold uppercase text-[#092961]">
                 <th className="px-3 pb-2">No.</th>
